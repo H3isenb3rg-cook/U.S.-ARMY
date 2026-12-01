@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Memória em uniformes | U.S. Army — proposta cultural</title><style>
+:root{--olive:#414831;--sand:#e9e1ce;--gold:#b6a16c;--ink:#20231c}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5f0e5;color:var(--ink);font:16px/1.7 Arial,sans-serif}header{background:#242820;color:#efe7d2;position:sticky;top:0;z-index:2;border-bottom:1px solid #b6a16c;display:flex;align-items:center;justify-content:space-between;padding:18px 6%;gap:20px}header strong{letter-spacing:4px;font-size:18px}header small{display:block;font-size:9px;letter-spacing:2px}nav{display:flex;gap:25px}a{color:inherit;text-decoration:none}nav a{font-size:12px;text-transform:uppercase;letter-spacing:1px}main section{padding:80px max(6%,calc((100% - 1160px)/2))}h1,h2,h3{font-family:Georgia,serif;line-height:1.05;margin:15px 0 22px}h1{font-size:clamp(46px,7vw,90px);font-weight:normal}h2{font-size:clamp(32px,4vw,48px);font-weight:normal}p{max-width:650px}.hero{min-height:580px;background:linear-gradient(100deg,#23271f,#414831);color:#f4ebd8;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}.hero img{width:100%;height:390px;object-fit:cover;border:1px solid var(--gold);padding:7px}.tag{font:700 11px Arial;letter-spacing:3px;text-transform:uppercase;color:#b29c67}.hero p{color:#d9d0bc}.btn{display:inline-block;border:1px solid var(--gold);padding:13px 22px;color:#f4ebd8;font-size:12px;text-transform:uppercase;letter-spacing:2px}.stripe{background:#c4b58d;color:#303426;text-align:center;padding:12px;letter-spacing:4px;font-size:10px}.intro{display:grid;grid-template-columns:1fr 1fr;gap:60px}.intro p{color:#626353}.gallery{background:#e9e1ce}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.reviews{background:#f7f3e9}.review-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.review{padding:26px;border:1px solid #d4c8ab;background:#fffaf0}.review b{display:block}.stars{color:#9b7b38;letter-spacing:3px}.note{font-size:12px;color:#777364}footer{padding:30px 6%;background:#242820;color:#ddd4bd;font-size:12px} @media(max-width:700px){header{flex-wrap:wrap}nav{gap:13px}.hero,.intro,.grid,.review-grid{grid-template-columns:1fr}main section{padding:50px 6%}.hero img{height:270px}}
+
+main section{padding-inline:max(6%,calc((100% - 1160px)/2));scroll-margin-top:90px}.hero,.intro,.grid,.review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero img{height:auto;max-width:100%;object-fit:contain}.review-grid{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:700px){main section{padding:50px 6%}.hero,.intro,.grid,.review-grid{grid-template-columns:minmax(0,1fr)}.hero img{height:auto}}
+.gallery .grid {
+  gap: 40px 32px;
+  margin-top: 54px;
+}
+.gallery figure {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  margin: 0;
+}
+.gallery figure:first-child { grid-column: 1 / -1; }
+.gallery-photo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  padding: 5px;
+  border: 1px solid var(--gold);
+  background: #f8f4e9;
+}
+.gallery figure:first-child .gallery-photo {
+  aspect-ratio: 1.95;
+  object-position: center 54%;
+}
+.gallery-toy {
+  position: absolute;
+  z-index: 0;
+  width: clamp(60px, 8vw, 106px);
+  height: auto;
+  opacity: .83;
+  filter: saturate(.62) sepia(.19) brightness(.88);
+  pointer-events: none;
+}
+.toy-1 { right: 12%; top: -41px; transform: rotate(9deg); }
+.toy-2 { right: -29px; top: 24%; transform: rotate(39deg); }
+.toy-3 { right: 11%; top: -32px; transform: rotate(-16deg); }
+.location {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  align-items: center;
+  gap: 32px;
+  background: var(--sand);
+}
+.location address { font-style: normal; }
+.location strong { display: block; }
+.location a { text-decoration: underline; text-underline-offset: .2em; }
+.location iframe {
+  width: 100%;
+  min-height: 300px;
+  border: 1px solid var(--gold);
+}
+@media (max-width: 700px) {
+  nav { flex-wrap: wrap; }
+  .gallery .grid { gap: 39px; margin-top: 43px; }
+  .gallery figure:first-child .gallery-photo { aspect-ratio: 4 / 3; }
+  .toy-1 { top: -26px; }
+  .toy-2 { left: 20%; right: auto; top: -27px; transform: rotate(-20deg); }
+  .toy-3 { top: -25px; }
+  .location { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .location iframe { min-height: 260px; }
+}
+
+.gallery-photo {
+  box-shadow: 0 3px 9px #332d2020;
+}
+
+.cinema {
+  color: #f5eddc;
+  background: #252c21;
+  border-block: 1px solid #877855;
+}
+.cinema-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 20px;
+}
+.cinema-card {
+  border: 1px solid #796d50;
+  background: #303729;
+  overflow: hidden;
+}
+.cinema-portrait {
+  height: clamp(230px,29vw,365px);
+  display: grid;
+  place-items: end center;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 75%,#62694b,#363e2d 75%);
+}
+.cinema-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 6px 12px #171c1480);
+}
+.cinema-portrait img[src="assets/miller.webp"] {
+  width: auto;
+  clip-path: url(#miller-contour);
+}
+.cinema-info {
+  padding: 21px;
+  border-top: 1px solid #796d50;
+}
+.cinema-info h3 { font-size: clamp(21px,2.4vw,29px); margin: 0 0 8px; }
+.cinema-info cite { color: #d0b989; }
+.cinema-info p { margin-bottom: 0; color: #e7deca; }
+.location { align-items: stretch; gap: 24px; }
+.contact-card {
+  padding: clamp(22px,4vw,40px);
+  background: #f8f4e9;
+  border: 1px solid var(--gold);
+  border-top: 4px solid var(--olive);
+  box-shadow: 0 6px 18px #332d2014;
+}
+.contact-card h2 { margin-top: 0; }
+.contact-card address p + p {
+  border-top: 1px solid #d9cfb9;
+  padding-top: 14px;
+}
+.contact-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.contact-actions a {
+  background: var(--olive);
+  color: #fff8e9;
+  padding: 9px 14px;
+  border: 1px solid var(--olive);
+  text-decoration: none;
+  font-size: .875rem;
+}
+.contact-actions a + a { background: transparent; color: var(--olive); }
+.contact-actions a:hover { box-shadow: inset 0 0 0 1px currentColor; }
+.location iframe { height: 100%; }
+@media (max-width: 700px) {
+  .cinema-grid { grid-template-columns: minmax(0,1fr); }
+  .cinema-portrait { height: min(78vw,340px); }
+  .location iframe { height: 280px; }
+}
+
+header {
+  background-color: #242820;
+  background-image: linear-gradient(90deg, #151a14b8, #151a14cf), url("assets/camuflagem.jpg");
+  background-position: center, center 38%;
+  background-size: cover, 370px auto;
+  background-repeat: no-repeat, repeat-x;
+  box-shadow: 0 2px 8px #151a1438;
+}
+header nav a:hover, header nav a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .35em;
+}
+@media (max-width: 700px) {
+  header nav { column-gap: 13px; row-gap: 7px; }
+  main section { scroll-margin-top: 118px; }
+}
+</style></head><body><svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs><clipPath id="miller-contour" clipPathUnits="objectBoundingBox">
+    <path transform="scale(0.002985074627,0.001677852349)"
+      d="M0 241 Q14 237 30 230 L41 227 L48 216 Q61 210 72 204 L80 194 Q76 176 71 164 L66 145 Q51 148 42 149 Q35 148 39 141 L50 129 Q49 103 54 81 Q63 44 91 22 Q118 1 153 1 Q189 1 209 26 Q229 49 233 76 Q235 93 232 104 L228 112 L231 123 Q232 130 226 134 L215 135 L213 142 L207 139 Q205 157 200 176 Q209 174 216 186 L225 200 Q236 203 245 217 Q261 222 276 233 L285 237 L282 229 L280 216 L286 215 L284 205 L293 203 L298 204 L296 214 L301 215 L304 233 L302 242 Q321 247 335 254 V596 H0 Z"/>
+  </clipPath></defs>
+</svg><header><div><strong>U.S. ARMY</strong><small>MEMÓRIA &amp; CULTURA</small></div><nav><a href="#sobre">História</a><a href="#galeria">Galeria</a><a href="#icones">Ícones</a><a href="#avaliacoes">Relatos</a><a href="#localizacao">Localização</a></nav></header><main><section class="hero"><div><span class="tag">Acervo cultural · registro visual</span><h1>História em<br/>cada detalhe.</h1><p>Um olhar sobre veículos, vestimentas e objetos que ajudam a contar a história da cultura militar.</p><a class="btn" href="#galeria">Explorar galeria</a></div><img alt="Registro fotográfico da fachada temática" src="assets/fachada.webp"/></section><section class="intro" id="sobre"><div><span class="tag">Sobre o acervo</span><h2>Objetos que contam histórias.</h2></div><p>Esta apresentação reúne registros fotográficos de veículos e vestimentas, destacando sua dimensão histórica e cultural. Cada peça pode servir como ponto de partida para conhecer diferentes épocas e contextos.</p></section><section class="gallery" id="galeria"><span class="tag">Registros fotográficos</span><h2>Um olhar sobre o acervo.</h2><div class="grid"><figure><img alt="Veículo histórico de serviço médico" src="assets/veiculo.webp" class="gallery-photo"/><img src="assets/boneco-1.png" alt="" class="gallery-toy toy-1" decoding="async"/></figure><figure><img alt="Vestimentas e insígnias" src="assets/uniformes.webp" class="gallery-photo"/><img src="assets/boneco-2.png" alt="" class="gallery-toy toy-2" decoding="async"/></figure><figure><img alt="Detalhes da coleção histórica" src="assets/colecao.webp" class="gallery-photo"/><img src="assets/boneco-3.png" alt="" class="gallery-toy toy-3" decoding="async"/></figure></div></section>
+<section id="icones" class="cinema" aria-labelledby="cinema-title">
+  <h2 id="cinema-title">Cultura militar no cinema</h2>
+  <div class="cinema-grid">
+    <article class="cinema-card">
+      <div class="cinema-portrait"><img src="assets/rambo.webp" alt="" loading="lazy" decoding="async"/></div>
+      <div class="cinema-info"><h3>John Rambo</h3><cite>Rambo: Programado para Matar</cite><p>Sylvester Stallone interpreta um veterano da Guerra do Vietnã que tenta seguir viagem por uma pequena cidade e entra em conflito com o xerife local.</p></div>
+    </article>
+    <article class="cinema-card">
+      <div class="cinema-portrait"><img src="assets/miller.webp" alt="" loading="lazy" decoding="async"/></div>
+      <div class="cinema-info"><h3>Capitão John Miller</h3><cite>O Resgate do Soldado Ryan</cite><p>Tom Hanks interpreta o capitão que lidera um grupo de soldados pela França, após o desembarque na Normandia, em busca do soldado James Ryan.</p></div>
+    </article>
+    <article class="cinema-card">
+      <div class="cinema-portrait"><img src="assets/maverick.webp" alt="" loading="lazy" decoding="async"/></div>
+      <div class="cinema-info"><h3>Pete “Maverick” Mitchell</h3><cite>Top Gun</cite><p>Tom Cruise interpreta o piloto da Marinha conhecido como Maverick. Na escola de pilotos de caça, ele enfrenta a rivalidade de Iceman e aprende a confiar na equipe.</p></div>
+    </article>
+  </div>
+</section>
+<section class="reviews" id="avaliacoes"><span class="tag">Relatos de visitantes</span><h2>Experiências compartilhadas.</h2><div class="review-grid"><article class="review"><b>Aline Ferreira</b><div aria-label="5 estrelas" class="stars">★★★★★</div><p>Destacou a atenção dos atendentes e o aprendizado sobre histórias e cultura.</p></article><article class="review"><b>Vinicius Mallada</b><div aria-label="5 estrelas" class="stars">★★★★★</div><p>Destacou o acervo histórico e seu interesse pelo tema.</p></article><article class="review"><b>Davi Rogerio Alves Feitosa</b><div aria-label="5 estrelas" class="stars">★★★★★</div><p>Comentou sobre a variedade de artigos e a personalização de relógios.</p></article></div><p class="note">Sínteses dos três comentários enviados, com foco na experiência cultural. A nota geral não é exibida nesta versão.</p></section>
+<section class="location" id="localizacao" aria-labelledby="location-title">
+  <div class="contact-card">
+    <h2 id="location-title">Localização e contato</h2>
+    <address>
+      <p><strong>Endereço</strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+dos+Imar%C3%A9s%2C+487+-+Moema%2C+S%C3%A3o+Paulo+-+SP%2C+04085-000" target="_blank" rel="noopener">Av. dos Imarés, 487 - Moema, São Paulo - SP, 04085-000</a></p>
+      <p><strong>Telefone</strong><a href="tel:+5511972363955">(11) 97236-3955</a></p>
+    </address>
+    <div class="contact-actions"><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+dos+Imar%C3%A9s%2C+487+-+Moema%2C+S%C3%A3o+Paulo+-+SP%2C+04085-000" target="_blank" rel="noopener">Abrir no Google Maps</a><a href="tel:+5511972363955">Ligar</a></div>
+  </div>
+  <iframe title="Mapa de localização em Moema" src="https://maps.google.com/maps?q=Av.+dos+Imar%C3%A9s%2C+487+-+Moema%2C+S%C3%A3o+Paulo+-+SP%2C+04085-000&amp;output=embed" loading="lazy" allowfullscreen></iframe>
+</section>
+</main><footer>U.S. Army · Proposta visual independente, não oficial. Fotografias fornecidas pelo solicitante.</footer></body></html>
